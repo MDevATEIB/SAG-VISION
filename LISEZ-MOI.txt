@@ -1,0 +1,15 @@
+SAG VISION MARKETING COMPAGNY — SITE VITRINE STATIQUE
+
+Ouvrir index.html dans un navigateur. Aucun serveur ni base de données requis.
+Le dossier assets contient le logo fourni.
+
+Coordonnées intégrées :
+WhatsApp : +235 94 91 31 76
+E-mail : sagvisionmarketingcompagny@gmail.com
+
+Pour modifier les textes, éditez index.html.
+Pour modifier les détails des fenêtres de services, éditez script.js.
+La galerie utilise des blocs graphiques provisoires. Remplacez-les par vos photos et légendes dans index.html.
+
+Le formulaire ouvre WhatsApp avec un message prérempli. Il n'enregistre pas les demandes.
+Pour publier le site, envoyez tout le dossier sur un hébergement statique comme Netlify ou GitHub Pages.
